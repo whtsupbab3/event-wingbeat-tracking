@@ -109,7 +109,7 @@ void tracking_default_params(TrackingParams *p, int width, int height)
 	*p = (TrackingParams){
 		.width = width,
 		.height = height,
-		.target_freq = 220.0,
+		.target_freq = 230.0,
 		.sigma_d = 80.0,
 		.sigma_p = 900.0,
 		.wmax = 0.3,

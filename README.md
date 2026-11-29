@@ -71,3 +71,7 @@ sit or crawl) are treated differently in the two datasets:
 - **ICTrap**: we follow Gebauer et al. Uncertain boxes are never counted, and
   a predicted box on one is not an error. Each camera frame is scored with the
   boxes from the first 10 ms step after the frame ends.
+
+## License
+
+MIT, see [`LICENSE`](LICENSE).
